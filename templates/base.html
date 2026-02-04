@@ -64,6 +64,18 @@
         .profile-menu:hover .dropdown-content {
             display: block;
         }
+        .dropdown-content button{
+            background: #e74c3c;
+            color: white;
+            border: none;
+            width: 100%;
+            text-align: left;
+            padding: 12px 15px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s ease;      
+          }
+
 
       .post-detail {
         max-width: 800px;
@@ -269,6 +281,7 @@
                             
 
                             <form method="post" action="{% url 'logout' %}">
+                                <button type='submit'>log out</button>
                             
                                {% csrf_token %}
 
@@ -300,3 +313,4 @@
 </div>
 </body>
 </html>
+
